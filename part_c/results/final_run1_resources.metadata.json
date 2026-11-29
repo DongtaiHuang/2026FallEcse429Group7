@@ -1,0 +1,20 @@
+{
+  "started_at": "2026-11-28T23:24:57.331956-05:00",
+  "pid": 13568,
+  "process_name": "java.exe",
+  "process_created_at_epoch": 1795926186.7571096,
+  "command": [
+    "C:\\Program Files\\Java\\jdk-21\\bin\\java.exe",
+    "-jar",
+    "C:\\Users\\yang\\Desktop\\Application_Being_Tested\\runTodoManagerRestAPI-1.5.5.jar"
+  ],
+  "os": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "python": "3.13.1",
+  "psutil": "7.2.2",
+  "logical_cpus": 20,
+  "total_ram_mib": 16010.75390625,
+  "requested_interval_seconds": 0.02,
+  "cpu_definition": "100% one core; machine percent divides by logical CPUs",
+  "memory_definition": "RSS is process physical memory, not Java heap size"
+}
