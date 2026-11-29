@@ -1,0 +1,3 @@
+# Versions used for data collection on the Windows test machine.
+psutil==7.2.2
+matplotlib==3.11.2
